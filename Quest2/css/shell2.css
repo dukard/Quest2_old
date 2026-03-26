@@ -1,0 +1,16 @@
+﻿body
+        {
+            font-family:Arial;          
+        }  
+
+.menu
+{ 
+	color: #000000; 
+	text-decoration: none;
+	font-size:smaller;
+}
+
+.menu:hover
+{
+    text-decoration: underline;
+}

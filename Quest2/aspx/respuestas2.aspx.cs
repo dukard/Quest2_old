@@ -1,0 +1,231 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.IO;
+using System.Data;
+using qlibrary5;
+
+namespace Quest2.aspx
+{
+    public partial class respuestas2 : System.Web.UI.Page
+    {
+        DataTable aux;
+        Boolean sindato;
+
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (Page.IsPostBack)
+            {
+                try
+                {
+                    if (cmd.Value == "nuevo") nuevo();
+                    if (cmd.Value == "editar") editar();
+                    if (cmd.Value == "borrar") borrar();
+                    if (!laberror.Visible)
+                    {
+                        cmd.Value = "";
+                        llena_datos();
+                    }
+                }
+                catch (Exception er)
+                {
+                    Response.Write(er.ToString());
+                }
+            }
+            else
+            {
+                llena_datos();
+            }
+
+        }
+
+
+        protected void llena_datos()
+        {
+            ddl1.Items.Clear();
+            ddl1.Items.Add("radiobutton");
+            ddl1.Items.Add("checkbox");
+            ddl1.Items.Add("textbox");
+            ddl1.Items.Add("textarea");
+            String sql = "select * from Ttiposresp2 with (nolock) order by clave,tipo,posicion";
+            if (get_dato(sql))
+            {
+                gv.DataSource = aux;
+                aux.Dispose();
+                gv.DataBind();
+            }
+            else
+            {
+                if (sindato)
+                {
+                    pan3.Visible = false;
+                    Response.Write("<br/><br/><br/><center><input id='boton' type='button' value='Nuevo' onclick='nuevo();' /></center>");
+                }
+            }
+        }
+
+        protected void nuevo()
+        {
+            int valor = 0;
+            laberror.Visible = false;
+            if (!(t4.Text.Trim() == "")) valor = int.Parse(t4.Text.Trim());
+            if (!dato("insert", "", "'" + t1.Text.Trim() + "','" + ddl1.Text + "'," + int.Parse(t2.Text.Trim()) + ",'" + t3.Text.Trim() + "'," + valor, "Ttiposresp2", ""))
+            {
+                cmd.Value = "";
+            }
+
+        }
+
+        protected void editar()
+        {
+            int valor = 0;
+            laberror.Visible = false;
+            if (!(t4.Text.Trim() == "")) valor = int.Parse(t4.Text.Trim());
+            if (!dato("update", "", "clave='" + t1.Text.Trim() + "',tipo='" + ddl1.Text + "',posicion=" + int.Parse(t2.Text.Trim()) + ",respuesta='" + t3.Text.Trim() + "',valor=" + int.Parse(t4.Text.Trim()), "Ttiposresp2", "id=" + ids.Value))
+            {
+                cmd.Value = "";
+            }
+        }
+
+        protected void borrar()
+        {
+            laberror.Visible = false;
+            if (!dato("delete", "", "", "Ttiposresp2", "id=" + ids.Value))
+            {
+                cmd.Value = "";
+            }
+        }
+
+        protected void data_enlace(object sender, GridViewRowEventArgs e)
+        {
+            try
+            {
+                if (e.Row.DataItemIndex > -1)
+                {
+                    if (e.Row.DataItemIndex == 0)
+                    {
+                        gv.HeaderRow.Cells[0].Text = "Id";
+                        gv.HeaderRow.Cells[0].HorizontalAlign = HorizontalAlign.Left;
+                        gv.HeaderRow.Cells[1].Text = "Clave";
+                        gv.HeaderRow.Cells[1].HorizontalAlign = HorizontalAlign.Left;
+                        gv.HeaderRow.Cells[2].Text = "Tipo";
+                        gv.HeaderRow.Cells[2].HorizontalAlign = HorizontalAlign.Left;
+                        gv.HeaderRow.Cells[3].Text = "Posición";
+                        gv.HeaderRow.Cells[3].HorizontalAlign = HorizontalAlign.Left;
+                        gv.HeaderRow.Cells[4].Text = "Respuesta";
+                        gv.HeaderRow.Cells[4].HorizontalAlign = HorizontalAlign.Left;
+                        gv.HeaderRow.Cells[5].Text = "Valor";
+                        gv.HeaderRow.Cells[5].HorizontalAlign = HorizontalAlign.Left;
+                    }
+
+                    Panel div = new Panel();
+                    String ids = e.Row.Cells[0].Text.ToString();
+                    div.ID = "nek0_" + ids;
+                    div.Controls.Add(new LiteralControl(ids));
+                    e.Row.Cells[0].Text = "";
+                    e.Row.Cells[0].Controls.Add(div);
+                    div = null;
+
+                    div = new Panel();
+                    div.ID = "nek1_" + ids;
+                    div.Controls.Add(new LiteralControl(e.Row.Cells[1].Text.Trim()));
+                    e.Row.Cells[1].Text = "";
+                    e.Row.Cells[1].Controls.Add(div);
+                    div = null;
+
+                    div = new Panel();
+                    div.ID = "nek2_" + ids;
+                    div.Controls.Add(new LiteralControl(e.Row.Cells[2].Text.Trim()));
+                    e.Row.Cells[2].Text = "";
+                    e.Row.Cells[2].Controls.Add(div);
+                    div = null;
+
+
+                    div = new Panel();
+                    div.ID = "nek3_" + ids;
+                    div.Controls.Add(new LiteralControl(e.Row.Cells[3].Text.Trim()));
+                    e.Row.Cells[3].Text = "";
+                    e.Row.Cells[3].Controls.Add(div);
+                    div = null;
+
+                    div = new Panel();
+                    div.ID = "nek4_" + ids;
+                    div.Controls.Add(new LiteralControl(e.Row.Cells[4].Text.Trim()));
+                    e.Row.Cells[4].Text = "";
+                    e.Row.Cells[4].Controls.Add(div);
+                    div = null;
+
+                    div = new Panel();
+                    div.ID = "nek5_" + ids;
+                    div.Controls.Add(new LiteralControl(e.Row.Cells[5].Text.Trim()));
+                    e.Row.Cells[5].Text = "";
+                    e.Row.Cells[5].Controls.Add(div);
+                    div = null;
+                }
+            }
+            catch (Exception er)
+            {
+                Response.Write(er.ToString());
+            }
+        }
+
+        private Boolean get_dato(String cad)
+        {
+            qfunciones5 obj = new qfunciones5();
+            try
+            {
+                sindato = false;
+                if (obj.show_sql(cad))
+                {
+                    aux = null;
+                    aux = obj.dt;
+                    obj.dt.Dispose();
+                    obj = null;
+                    return true;
+                }
+                else
+                {
+                    if (obj.error == "Sin Datos") sindato = true;
+                    else Response.Write("<center>" + obj.error + "</center>");
+                    obj = null;
+                    return false;
+                }
+            }
+            catch (Exception er)
+            {
+                Response.Write(er.ToString());
+                obj = null;
+                return false;
+            }
+        }
+
+        private Boolean dato(String cmd, String columnas, String values, String tabla, String where)
+        {
+            qfunciones5 obj = new qfunciones5();
+            try
+            {
+                if (obj.data(cmd, columnas, values, tabla, where))
+                {
+                    obj = null;
+                    return true;
+                }
+                else
+                {
+                    Response.Write("<center>" + obj.error + "</center>");
+                    obj = null;
+                    return false;
+                }
+            }
+            catch (Exception er)
+            {
+                Response.Write(er.ToString());
+                obj = null;
+                return false;
+            }
+        }
+
+
+    }
+}

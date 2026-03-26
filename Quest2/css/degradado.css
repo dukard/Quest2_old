@@ -1,0 +1,436 @@
+.bordo1
+    {
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    border:1px solid #078DA4;
+    }
+
+#leg {
+   border-collapse: separate;
+   border-spacing: 20px; 
+}
+
+        .grad1 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top, #0C7FA8, LightSkyBlue); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right, #0C7FA8, LightSkyBlue); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right, #0C7FA8, LightSkyBlue); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right, #0C7FA8, LightSkyBlue); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad2 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top,indigo, #0C7FA8 ); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right, indigo,#0C7FA8); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right, indigo,#0C7FA8); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right, indigo,#0C7FA8); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad3 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left, red , yellow); /* For Safari 5.1 to 6.0 */
+  background: -o-linear-gradient(right, red, yellow); /* For Opera 11.1 to 12.0 */
+  background: -moz-linear-gradient(right, red, yellow); /* For Firefox 3.6 to 15 */
+  background: linear-gradient(to right, red , yellow); /* Standard syntax */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad4 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top, #006400,#00FF00 ); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right, #006400, #00FF00); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right, #006400,#00FF00); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right, #006400, #00FF00); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad5 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top, #800000,#FF0000 ); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right, #800000,#FF0000); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right,#800000,#FF0000); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right, #800000,#FF0000); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad6 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top,#008B8B,#7FFFD4  ); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right,#008B8B,#7FFFD4 ); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right,#008B8B,#7FFFD4); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right,#008B8B,#7FFFD4 ); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad7 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top,#8B4513,#FF7F50); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right,#8B4513,#FF7F50); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right,#8B4513,#FF7F50); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right,#8B4513,#FF7F50); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad8 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top,#FF1493,#FFC0CB); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right,#FF1493,#FFC0CB); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right,#FF1493,#FFC0CB); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right,#FF1493,#FFC0CB); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad9 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top,#2F4F4F,#B0C4DE); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right,#2F4F4F,#B0C4DE); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right,#2F4F4F,#B0C4DE); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right,#2F4F4F,#B0C4DE); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+        .grad10 {
+    background: red; /* For browsers that do not support gradients */    
+    background: -webkit-linear-gradient(left top,#b1bc0f,#eeff00); /* For Safari 5.1 to 6.0 */
+    background: -o-linear-gradient(bottom right,#b1bc0f,#eeff00); /* For Opera 11.1 to 12.0 */
+    background: -moz-linear-gradient(bottom right,#b1bc0f,#eeff00); /* For Firefox 3.6 to 15 */
+    background: linear-gradient(to bottom right,#b1bc0f,#eeff00); /* Standard syntax (must be last) */
+    position: relative;
+    display:inline-block;
+    -moz-border-radius-topleft: 5px;
+    -webkit-border-top-left-radius: 5px;
+    border-top-left-radius: 5px;
+    -moz-border-radius-topright: 5px;
+    -webkit-border-top-right-radius: 5px;
+    border-top-right-radius: 5px;    
+    -moz-border-radius-bottomright: 5px;
+    -webkit-border-bottom-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    -moz-border-radius-bottomleft: 5px;
+    -webkit-border-bottom-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+       
+               
+
+   /*     .tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dotted black;
+}*/
+
+.grad1 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad1:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad2 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad2:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad3 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad3:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad4 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad4:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad5 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad5:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad6 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad7 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad7:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad8 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad8:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad9 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad9:hover .tooltiptext {
+    visibility: visible;
+}
+
+.grad10 .tooltiptext {
+    visibility: hidden;
+    width: 80px;
+    background-color: #078DA4;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px 0;
+    border:1px solid #FFFFFF;
+
+    /* Position the tooltip */
+    position: absolute;
+    z-index: 1;
+}
+
+.grad10:hover .tooltiptext {
+    visibility: visible;
+}

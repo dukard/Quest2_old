@@ -1,0 +1,32 @@
+
+#demo-content {
+	position:relative;
+	width: 98%;
+	height:730px;
+	padding: 0;
+	border: none;
+}
+
+#titulo {
+	position:absolute;	
+	top:20px;
+	width:100%;
+	z-index:1;	
+}
+
+#texto
+{    
+    display:inline-block;    
+    top:0px;
+	font-family:Arial;
+	font-size:medium;
+	color:#FFFFFF;	
+}
+
+#liga
+{
+    color:#FFFFFF;
+    text-decoration: none;
+}
+
+

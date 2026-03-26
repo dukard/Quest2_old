@@ -1,0 +1,2140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C19BC1CC-66EE-4440-941A-174C8E607A67}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Quest2</RootNamespace>
+    <AssemblyName>Quest2</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <TargetFrameworkProfile />
+    <Use64BitIISExpress />
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <UseVSHostingProcess>false</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ClosedXML, Version=0.76.0.0, Culture=neutral, PublicKeyToken=fd1eb21b62ae805b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\ClosedXML.dll</HintPath>
+    </Reference>
+    <Reference Include="intra_library, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\intra_library.dll</HintPath>
+    </Reference>
+    <Reference Include="library2, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\library2.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.9.0.1\lib\net40\Newtonsoft.Json.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Oracle.ManagedDataAccess, Version=4.121.2.0, Culture=neutral, PublicKeyToken=89b483f429c47342, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Oracle.ManagedDataAccess.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary10, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary10.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary11, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary11.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary2, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary2.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary3, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary3.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary4, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary4.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary5, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary5.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary6, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary6.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary7, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary7.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary8, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary8.dll</HintPath>
+    </Reference>
+    <Reference Include="qlibrary9, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\qlibrary9.dll</HintPath>
+    </Reference>
+    <Reference Include="quest_emailsender, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\quest_emailsender.dll</HintPath>
+    </Reference>
+    <Reference Include="quest_emailsender2, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\quest_emailsender2.dll</HintPath>
+    </Reference>
+    <Reference Include="quest_emailsender4, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\quest_emailsender4.dll</HintPath>
+    </Reference>
+    <Reference Include="sms_library, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\sms_library.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="wlibrary, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\wlibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="wlibrary1, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\wlibrary1.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="aspx\acuenta.aspx" />
+    <Content Include="aspx\addmodelos.aspx" />
+    <Content Include="aspx\admin.aspx" />
+    <Content Include="aspx\admineventos.aspx" />
+    <Content Include="aspx\adminfuentes.aspx" />
+    <Content Include="aspx\adminseg.aspx" />
+    <Content Include="aspx\admin_alarmas.aspx" />
+    <Content Include="aspx\advendedores.aspx" />
+    <Content Include="aspx\agenandroid.aspx" />
+    <Content Include="aspx\agencias.aspx" />
+    <Content Include="aspx\alarmasemail.aspx" />
+    <Content Include="aspx\alerta.aspx" />
+    <Content Include="aspx\altalogo.aspx" />
+    <Content Include="aspx\alta_catalogo.aspx" />
+    <Content Include="aspx\alta_eventos.aspx" />
+    <Content Include="aspx\alta_prosp.aspx" />
+    <Content Include="aspx\alta_prosp2.aspx" />
+    <Content Include="aspx\alta_prosp_golfo.aspx" />
+    <Content Include="aspx\alta_prosp_permiso.aspx" />
+    <Content Include="aspx\alta_redes.aspx" />
+    <Content Include="aspx\alta_usuarios.aspx" />
+    <Content Include="aspx\arbol.aspx" />
+    <Content Include="aspx\barras.aspx" />
+    <Content Include="aspx\bitacora.aspx" />
+    <Content Include="aspx\datclient.aspx" />
+    <Content Include="aspx\depurar.aspx" />
+    <Content Include="aspx\detalle.aspx" />
+    <Content Include="aspx\directorio.aspx" />
+    <Content Include="aspx\encreporte.aspx" />
+    <Content Include="aspx\encreporte2.aspx" />
+    <Content Include="aspx\evento.aspx" />
+    <Content Include="aspx\eventos_report.aspx" />
+    <Content Include="aspx\export.aspx" />
+    <Content Include="aspx\fondos.aspx" />
+    <Content Include="aspx\gal1.aspx" />
+    <Content Include="aspx\gerentenc.aspx" />
+    <Content Include="aspx\grafica.aspx" />
+    <Content Include="aspx\impprosp.aspx" />
+    <Content Include="aspx\ios_notifications.aspx" />
+    <Content Include="aspx\letter_send.aspx" />
+    <Content Include="aspx\lista_alarmas.aspx" />
+    <Content Include="aspx\matrices.aspx" />
+    <Content Include="aspx\matriz.aspx" />
+    <Content Include="aspx\matriz2.aspx" />
+    <Content Include="aspx\matriz3.aspx" />
+    <Content Include="aspx\matriz4.aspx" />
+    <Content Include="aspx\matriz5.aspx" />
+    <Content Include="aspx\matriz6.aspx" />
+    <Content Include="aspx\merca.aspx" />
+    <Content Include="aspx\modal.aspx" />
+    <Content Include="aspx\modelos.aspx" />
+    <Content Include="aspx\modelos2.aspx" />
+    <Content Include="aspx\pedidoglobal.aspx" />
+    <Content Include="aspx\pie.aspx" />
+    <Content Include="aspx\pie3d.aspx" />
+    <Content Include="aspx\plantillacarta.aspx" />
+    <Content Include="aspx\preguntas.aspx" />
+    <Content Include="aspx\preguntas2.aspx" />
+    <Content Include="aspx\promocionmes.aspx" />
+    <Content Include="aspx\prospectos.aspx" />
+    <Content Include="aspx\prospectosgolfo.aspx" />
+    <Content Include="aspx\prospectospermiso.aspx" />
+    <Content Include="aspx\prospectos_semi.aspx" />
+    <Content Include="aspx\quest2admin.aspx" />
+    <Content Include="aspx\razon.aspx" />
+    <Content Include="aspx\report.aspx" />
+    <Content Include="aspx\reporte.aspx" />
+    <Content Include="aspx\reporte2.aspx" />
+    <Content Include="aspx\reporte3.aspx" />
+    <Content Include="aspx\reporte4.aspx" />
+    <Content Include="aspx\reporte5.aspx" />
+    <Content Include="aspx\reporte6.aspx" />
+    <Content Include="aspx\reportegolfo.aspx" />
+    <Content Include="aspx\reportehyp.aspx" />
+    <Content Include="aspx\reportes.aspx" />
+    <Content Include="aspx\respuestas.aspx" />
+    <Content Include="aspx\respuestas2.aspx" />
+    <Content Include="aspx\resumen.aspx" />
+    <Content Include="aspx\rsalert_users.aspx" />
+    <Content Include="aspx\sender.aspx" />
+    <Content Include="aspx\send_sms.aspx" />
+    <Content Include="aspx\shell4.aspx" />
+    <Content Include="aspx\shell5.aspx" />
+    <Content Include="aspx\sistemas.aspx" />
+    <Content Include="aspx\stat.aspx" />
+    <Content Include="aspx\tabla1.aspx" />
+    <Content Include="aspx\tablas.aspx" />
+    <Content Include="aspx\tabla_updates.aspx" />
+    <Content Include="aspx\testconnections.aspx" />
+    <Content Include="aspx\tomadeautos_users.aspx" />
+    <Content Include="aspx\total.aspx" />
+    <Content Include="aspx\usersquesttablets.aspx" />
+    <Content Include="aspx\usuariostablets.aspx" />
+    <Content Include="aspx\vendedores.aspx" />
+    <Content Include="aspx\vendedores2.aspx" />
+    <Content Include="aspx\vend_mercedes.aspx" />
+    <Content Include="aspx\ventana.aspx" />
+    <Content Include="aspx\ventana2.aspx" />
+    <Content Include="bin\ClosedXML.dll" />
+    <Content Include="bin\ClosedXML.XML" />
+    <Content Include="bin\DocumentFormat.OpenXml.dll" />
+    <Content Include="bin\intra_library.dll" />
+    <Content Include="bin\library2.dll" />
+    <Content Include="bin\Oracle.ManagedDataAccess.dll" />
+    <Content Include="bin\qlibrary10.dll" />
+    <Content Include="bin\qlibrary11.dll" />
+    <Content Include="bin\qlibrary2.dll" />
+    <Content Include="bin\qlibrary3.dll" />
+    <Content Include="bin\qlibrary4.dll" />
+    <Content Include="bin\qlibrary5.dll" />
+    <Content Include="bin\qlibrary6.dll" />
+    <Content Include="bin\qlibrary7.dll" />
+    <Content Include="bin\qlibrary8.dll" />
+    <Content Include="bin\qlibrary9.dll" />
+    <Content Include="bin\Quest2.dll" />
+    <Content Include="bin\Quest2.pdb" />
+    <Content Include="bin\quest_emailsender.dll" />
+    <Content Include="bin\quest_emailsender2.dll" />
+    <Content Include="bin\sms_library.dll" />
+    <Content Include="bin\wlibrary.dll" />
+    <Content Include="bin\wlibrary1.dll" />
+    <Content Include="code\css\highcharts.css" />
+    <Content Include="code\css\themes\dark-unica.css" />
+    <Content Include="code\css\themes\grid-light.css" />
+    <Content Include="code\css\themes\sand-signika.css" />
+    <Content Include="code\es-modules\error.js" />
+    <Content Include="code\es-modules\masters\highcharts-3d.src.js" />
+    <Content Include="code\es-modules\masters\highcharts-more.src.js" />
+    <Content Include="code\es-modules\masters\highcharts.src.js" />
+    <Content Include="code\es-modules\masters\modules\accessibility.src.js" />
+    <Content Include="code\es-modules\masters\modules\annotations.src.js" />
+    <Content Include="code\es-modules\masters\modules\boost-canvas.src.js" />
+    <Content Include="code\es-modules\masters\modules\boost.src.js" />
+    <Content Include="code\es-modules\masters\modules\broken-axis.src.js" />
+    <Content Include="code\es-modules\masters\modules\bullet.src.js" />
+    <Content Include="code\es-modules\masters\modules\data.src.js" />
+    <Content Include="code\es-modules\masters\modules\drag-panes.src.js" />
+    <Content Include="code\es-modules\masters\modules\drilldown.src.js" />
+    <Content Include="code\es-modules\masters\modules\export-data.src.js" />
+    <Content Include="code\es-modules\masters\modules\exporting.src.js" />
+    <Content Include="code\es-modules\masters\modules\funnel.src.js" />
+    <Content Include="code\es-modules\masters\modules\gantt.src.js" />
+    <Content Include="code\es-modules\masters\modules\grid-axis.src.js" />
+    <Content Include="code\es-modules\masters\modules\heatmap.src.js" />
+    <Content Include="code\es-modules\masters\modules\histogram-bellcurve.src.js" />
+    <Content Include="code\es-modules\masters\modules\item-series.src.js" />
+    <Content Include="code\es-modules\masters\modules\no-data-to-display.src.js" />
+    <Content Include="code\es-modules\masters\modules\offline-exporting.src.js" />
+    <Content Include="code\es-modules\masters\modules\oldie.src.js" />
+    <Content Include="code\es-modules\masters\modules\overlapping-datalabels.src.js" />
+    <Content Include="code\es-modules\masters\modules\parallel-coordinates.src.js" />
+    <Content Include="code\es-modules\masters\modules\pareto.src.js" />
+    <Content Include="code\es-modules\masters\modules\pattern-fill.src.js" />
+    <Content Include="code\es-modules\masters\modules\sankey.src.js" />
+    <Content Include="code\es-modules\masters\modules\series-label.src.js" />
+    <Content Include="code\es-modules\masters\modules\solid-gauge.src.js" />
+    <Content Include="code\es-modules\masters\modules\static-scale.src.js" />
+    <Content Include="code\es-modules\masters\modules\stock.src.js" />
+    <Content Include="code\es-modules\masters\modules\streamgraph.src.js" />
+    <Content Include="code\es-modules\masters\modules\sunburst.src.js" />
+    <Content Include="code\es-modules\masters\modules\tilemap.src.js" />
+    <Content Include="code\es-modules\masters\modules\treemap.src.js" />
+    <Content Include="code\es-modules\masters\modules\variable-pie.src.js" />
+    <Content Include="code\es-modules\masters\modules\variwide.src.js" />
+    <Content Include="code\es-modules\masters\modules\vector.src.js" />
+    <Content Include="code\es-modules\masters\modules\windbarb.src.js" />
+    <Content Include="code\es-modules\masters\modules\wordcloud.src.js" />
+    <Content Include="code\es-modules\masters\modules\xrange.src.js" />
+    <Content Include="code\es-modules\masters\themes\avocado.js" />
+    <Content Include="code\es-modules\masters\themes\avocado.src.js" />
+    <Content Include="code\es-modules\masters\themes\dark-blue.src.js" />
+    <Content Include="code\es-modules\masters\themes\dark-green.src.js" />
+    <Content Include="code\es-modules\masters\themes\dark-unica.src.js" />
+    <Content Include="code\es-modules\masters\themes\gray.src.js" />
+    <Content Include="code\es-modules\masters\themes\grid-light.src.js" />
+    <Content Include="code\es-modules\masters\themes\grid.src.js" />
+    <Content Include="code\es-modules\masters\themes\sand-signika.src.js" />
+    <Content Include="code\es-modules\masters\themes\skies.src.js" />
+    <Content Include="code\es-modules\masters\themes\sunset.js" />
+    <Content Include="code\es-modules\masters\themes\sunset.src.js" />
+    <Content Include="code\es-modules\mixins\ajax.js" />
+    <Content Include="code\es-modules\mixins\centered-series.js" />
+    <Content Include="code\es-modules\mixins\derived-series.js" />
+    <Content Include="code\es-modules\mixins\draw-point.js" />
+    <Content Include="code\es-modules\mixins\on-series.js" />
+    <Content Include="code\es-modules\mixins\tree-series.js" />
+    <Content Include="code\es-modules\modules\a11y-i18n.src.js" />
+    <Content Include="code\es-modules\modules\annotations.src.js" />
+    <Content Include="code\es-modules\modules\bellcurve.src.js" />
+    <Content Include="code\es-modules\modules\boost-canvas.src.js" />
+    <Content Include="code\es-modules\modules\boost.src.js" />
+    <Content Include="code\es-modules\modules\broken-axis.src.js" />
+    <Content Include="code\es-modules\modules\bullet.src.js" />
+    <Content Include="code\es-modules\modules\data.src.js" />
+    <Content Include="code\es-modules\modules\drag-panes.src.js" />
+    <Content Include="code\es-modules\modules\drilldown.src.js" />
+    <Content Include="code\es-modules\modules\export-data.src.js" />
+    <Content Include="code\es-modules\modules\exporting.src.js" />
+    <Content Include="code\es-modules\modules\funnel.src.js" />
+    <Content Include="code\es-modules\modules\histogram.src.js" />
+    <Content Include="code\es-modules\modules\item-series.src.js" />
+    <Content Include="code\es-modules\modules\keyboard-navigation.src.js" />
+    <Content Include="code\es-modules\modules\no-data-to-display.src.js" />
+    <Content Include="code\es-modules\modules\offline-exporting.src.js" />
+    <Content Include="code\es-modules\modules\oldie.src.js" />
+    <Content Include="code\es-modules\modules\overlapping-datalabels.src.js" />
+    <Content Include="code\es-modules\modules\parallel-coordinates.src.js" />
+    <Content Include="code\es-modules\modules\pareto.src.js" />
+    <Content Include="code\es-modules\modules\pattern-fill.src.js" />
+    <Content Include="code\es-modules\modules\sankey.src.js" />
+    <Content Include="code\es-modules\modules\screen-reader.src.js" />
+    <Content Include="code\es-modules\modules\series-label.src.js" />
+    <Content Include="code\es-modules\modules\solid-gauge.src.js" />
+    <Content Include="code\es-modules\modules\static-scale.src.js" />
+    <Content Include="code\es-modules\modules\streamgraph.src.js" />
+    <Content Include="code\es-modules\modules\sunburst.src.js" />
+    <Content Include="code\es-modules\modules\tilemap.src.js" />
+    <Content Include="code\es-modules\modules\treemap.src.js" />
+    <Content Include="code\es-modules\modules\variable-pie.src.js" />
+    <Content Include="code\es-modules\modules\variwide.src.js" />
+    <Content Include="code\es-modules\modules\vector.src.js" />
+    <Content Include="code\es-modules\modules\windbarb.src.js" />
+    <Content Include="code\es-modules\modules\wordcloud.src.js" />
+    <Content Include="code\es-modules\modules\xrange.src.js" />
+    <Content Include="code\es-modules\parts-3d\Axis.js" />
+    <Content Include="code\es-modules\parts-3d\Chart.js" />
+    <Content Include="code\es-modules\parts-3d\Column.js" />
+    <Content Include="code\es-modules\parts-3d\Globals.js" />
+    <Content Include="code\es-modules\parts-3d\Intro.js" />
+    <Content Include="code\es-modules\parts-3d\Math.js" />
+    <Content Include="code\es-modules\parts-3d\Pie.js" />
+    <Content Include="code\es-modules\parts-3d\Scatter.js" />
+    <Content Include="code\es-modules\parts-3d\Series.js" />
+    <Content Include="code\es-modules\parts-3d\SVGRenderer.js" />
+    <Content Include="code\es-modules\parts-3d\VMLRenderer.js" />
+    <Content Include="code\es-modules\parts-gantt\gantt.js" />
+    <Content Include="code\es-modules\parts-gantt\grid-axis.js" />
+    <Content Include="code\es-modules\parts-map\ColorAxis.js" />
+    <Content Include="code\es-modules\parts-map\ColorSeriesMixin.js" />
+    <Content Include="code\es-modules\parts-map\GeoJSON.js" />
+    <Content Include="code\es-modules\parts-map\HeatmapIntro.js" />
+    <Content Include="code\es-modules\parts-map\HeatmapSeries.js" />
+    <Content Include="code\es-modules\parts-map\Intro.js" />
+    <Content Include="code\es-modules\parts-map\IntroMapModule.js" />
+    <Content Include="code\es-modules\parts-map\Map.js" />
+    <Content Include="code\es-modules\parts-map\MapAxis.js" />
+    <Content Include="code\es-modules\parts-map\MapBubbleSeries.js" />
+    <Content Include="code\es-modules\parts-map\MapLineSeries.js" />
+    <Content Include="code\es-modules\parts-map\MapNavigation.js" />
+    <Content Include="code\es-modules\parts-map\MapPointer.js" />
+    <Content Include="code\es-modules\parts-map\MapPointSeries.js" />
+    <Content Include="code\es-modules\parts-map\MapSeries.js" />
+    <Content Include="code\es-modules\parts-more\AreaRangeSeries.js" />
+    <Content Include="code\es-modules\parts-more\AreaSplineRangeSeries.js" />
+    <Content Include="code\es-modules\parts-more\BoxPlotSeries.js" />
+    <Content Include="code\es-modules\parts-more\BubbleSeries.js" />
+    <Content Include="code\es-modules\parts-more\ColumnRangeSeries.js" />
+    <Content Include="code\es-modules\parts-more\ErrorBarSeries.js" />
+    <Content Include="code\es-modules\parts-more\GaugeSeries.js" />
+    <Content Include="code\es-modules\parts-more\Intro.js" />
+    <Content Include="code\es-modules\parts-more\Pane.js" />
+    <Content Include="code\es-modules\parts-more\Polar.js" />
+    <Content Include="code\es-modules\parts-more\PolygonSeries.js" />
+    <Content Include="code\es-modules\parts-more\RadialAxis.js" />
+    <Content Include="code\es-modules\parts-more\WaterfallSeries.js" />
+    <Content Include="code\es-modules\parts.js" />
+    <Content Include="code\es-modules\parts\AreaSeries.js" />
+    <Content Include="code\es-modules\parts\AreaSplineSeries.js" />
+    <Content Include="code\es-modules\parts\Axis.js" />
+    <Content Include="code\es-modules\parts\BarSeries.js" />
+    <Content Include="code\es-modules\parts\CandlestickSeries.js" />
+    <Content Include="code\es-modules\parts\Chart.js" />
+    <Content Include="code\es-modules\parts\Color.js" />
+    <Content Include="code\es-modules\parts\ColumnSeries.js" />
+    <Content Include="code\es-modules\parts\DataGrouping.js" />
+    <Content Include="code\es-modules\parts\DataLabels.js" />
+    <Content Include="code\es-modules\parts\DateTimeAxis.js" />
+    <Content Include="code\es-modules\parts\Dynamics.js" />
+    <Content Include="code\es-modules\parts\FlagsSeries.js" />
+    <Content Include="code\es-modules\parts\Globals.js" />
+    <Content Include="code\es-modules\parts\Html.js" />
+    <Content Include="code\es-modules\parts\Interaction.js" />
+    <Content Include="code\es-modules\parts\Legend.js" />
+    <Content Include="code\es-modules\parts\LogarithmicAxis.js" />
+    <Content Include="code\es-modules\parts\MSPointer.js" />
+    <Content Include="code\es-modules\parts\Navigator.js" />
+    <Content Include="code\es-modules\parts\OHLCSeries.js" />
+    <Content Include="code\es-modules\parts\Options.js" />
+    <Content Include="code\es-modules\parts\OrdinalAxis.js" />
+    <Content Include="code\es-modules\parts\PieSeries.js" />
+    <Content Include="code\es-modules\parts\PlotBandSeries.experimental.js" />
+    <Content Include="code\es-modules\parts\PlotLineOrBand.js" />
+    <Content Include="code\es-modules\parts\Point.js" />
+    <Content Include="code\es-modules\parts\Pointer.js" />
+    <Content Include="code\es-modules\parts\RangeSelector.js" />
+    <Content Include="code\es-modules\parts\Responsive.js" />
+    <Content Include="code\es-modules\parts\ScatterSeries.js" />
+    <Content Include="code\es-modules\parts\ScrollablePlotArea.js" />
+    <Content Include="code\es-modules\parts\Scrollbar.js" />
+    <Content Include="code\es-modules\parts\Series.js" />
+    <Content Include="code\es-modules\parts\SplineSeries.js" />
+    <Content Include="code\es-modules\parts\Stacking.js" />
+    <Content Include="code\es-modules\parts\StockChart.js" />
+    <Content Include="code\es-modules\parts\SvgRenderer.js" />
+    <Content Include="code\es-modules\parts\Tick.js" />
+    <Content Include="code\es-modules\parts\Time.js" />
+    <Content Include="code\es-modules\parts\Tooltip.js" />
+    <Content Include="code\es-modules\parts\TouchPointer.js" />
+    <Content Include="code\es-modules\parts\Utilities.js" />
+    <Content Include="code\es-modules\supplemental.docs.js" />
+    <Content Include="code\es-modules\themes\avocado.js" />
+    <Content Include="code\es-modules\themes\dark-blue.js" />
+    <Content Include="code\es-modules\themes\dark-green.js" />
+    <Content Include="code\es-modules\themes\dark-unica.js" />
+    <Content Include="code\es-modules\themes\gray.js" />
+    <Content Include="code\es-modules\themes\grid-light.js" />
+    <Content Include="code\es-modules\themes\grid.js" />
+    <Content Include="code\es-modules\themes\sand-signika.js" />
+    <Content Include="code\es-modules\themes\skies.js" />
+    <Content Include="code\es-modules\themes\sunset.js" />
+    <Content Include="code\highcharts-3d.js" />
+    <Content Include="code\highcharts-3d.src.js" />
+    <Content Include="code\highcharts-more.js" />
+    <Content Include="code\highcharts-more.src.js" />
+    <Content Include="code\highcharts.js" />
+    <Content Include="code\highcharts.src.js" />
+    <Content Include="code\js\es-modules\error.js" />
+    <Content Include="code\js\es-modules\masters\highcharts-3d.src.js" />
+    <Content Include="code\js\es-modules\masters\highcharts-more.src.js" />
+    <Content Include="code\js\es-modules\masters\highcharts.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\accessibility.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\annotations.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\boost-canvas.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\boost.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\broken-axis.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\bullet.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\data.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\drag-panes.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\drilldown.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\export-data.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\exporting.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\funnel.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\gantt.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\grid-axis.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\heatmap.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\histogram-bellcurve.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\item-series.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\no-data-to-display.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\offline-exporting.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\oldie.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\overlapping-datalabels.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\parallel-coordinates.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\pareto.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\pattern-fill.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\sankey.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\series-label.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\solid-gauge.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\static-scale.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\stock.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\streamgraph.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\sunburst.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\tilemap.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\treemap.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\variable-pie.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\variwide.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\vector.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\windbarb.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\wordcloud.src.js" />
+    <Content Include="code\js\es-modules\masters\modules\xrange.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\avocado.js" />
+    <Content Include="code\js\es-modules\masters\themes\avocado.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\dark-blue.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\dark-green.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\dark-unica.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\gray.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\grid-light.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\grid.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\sand-signika.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\skies.src.js" />
+    <Content Include="code\js\es-modules\masters\themes\sunset.js" />
+    <Content Include="code\js\es-modules\masters\themes\sunset.src.js" />
+    <Content Include="code\js\es-modules\mixins\ajax.js" />
+    <Content Include="code\js\es-modules\mixins\centered-series.js" />
+    <Content Include="code\js\es-modules\mixins\derived-series.js" />
+    <Content Include="code\js\es-modules\mixins\draw-point.js" />
+    <Content Include="code\js\es-modules\mixins\on-series.js" />
+    <Content Include="code\js\es-modules\mixins\tree-series.js" />
+    <Content Include="code\js\es-modules\modules\a11y-i18n.src.js" />
+    <Content Include="code\js\es-modules\modules\annotations.src.js" />
+    <Content Include="code\js\es-modules\modules\bellcurve.src.js" />
+    <Content Include="code\js\es-modules\modules\boost-canvas.src.js" />
+    <Content Include="code\js\es-modules\modules\boost.src.js" />
+    <Content Include="code\js\es-modules\modules\broken-axis.src.js" />
+    <Content Include="code\js\es-modules\modules\bullet.src.js" />
+    <Content Include="code\js\es-modules\modules\data.src.js" />
+    <Content Include="code\js\es-modules\modules\drag-panes.src.js" />
+    <Content Include="code\js\es-modules\modules\drilldown.src.js" />
+    <Content Include="code\js\es-modules\modules\export-data.src.js" />
+    <Content Include="code\js\es-modules\modules\exporting.src.js" />
+    <Content Include="code\js\es-modules\modules\funnel.src.js" />
+    <Content Include="code\js\es-modules\modules\histogram.src.js" />
+    <Content Include="code\js\es-modules\modules\item-series.src.js" />
+    <Content Include="code\js\es-modules\modules\keyboard-navigation.src.js" />
+    <Content Include="code\js\es-modules\modules\no-data-to-display.src.js" />
+    <Content Include="code\js\es-modules\modules\offline-exporting.src.js" />
+    <Content Include="code\js\es-modules\modules\oldie.src.js" />
+    <Content Include="code\js\es-modules\modules\overlapping-datalabels.src.js" />
+    <Content Include="code\js\es-modules\modules\parallel-coordinates.src.js" />
+    <Content Include="code\js\es-modules\modules\pareto.src.js" />
+    <Content Include="code\js\es-modules\modules\pattern-fill.src.js" />
+    <Content Include="code\js\es-modules\modules\sankey.src.js" />
+    <Content Include="code\js\es-modules\modules\screen-reader.src.js" />
+    <Content Include="code\js\es-modules\modules\series-label.src.js" />
+    <Content Include="code\js\es-modules\modules\solid-gauge.src.js" />
+    <Content Include="code\js\es-modules\modules\static-scale.src.js" />
+    <Content Include="code\js\es-modules\modules\streamgraph.src.js" />
+    <Content Include="code\js\es-modules\modules\sunburst.src.js" />
+    <Content Include="code\js\es-modules\modules\tilemap.src.js" />
+    <Content Include="code\js\es-modules\modules\treemap.src.js" />
+    <Content Include="code\js\es-modules\modules\variable-pie.src.js" />
+    <Content Include="code\js\es-modules\modules\variwide.src.js" />
+    <Content Include="code\js\es-modules\modules\vector.src.js" />
+    <Content Include="code\js\es-modules\modules\windbarb.src.js" />
+    <Content Include="code\js\es-modules\modules\wordcloud.src.js" />
+    <Content Include="code\js\es-modules\modules\xrange.src.js" />
+    <Content Include="code\js\es-modules\parts-3d\Axis.js" />
+    <Content Include="code\js\es-modules\parts-3d\Chart.js" />
+    <Content Include="code\js\es-modules\parts-3d\Column.js" />
+    <Content Include="code\js\es-modules\parts-3d\Globals.js" />
+    <Content Include="code\js\es-modules\parts-3d\Intro.js" />
+    <Content Include="code\js\es-modules\parts-3d\Math.js" />
+    <Content Include="code\js\es-modules\parts-3d\Pie.js" />
+    <Content Include="code\js\es-modules\parts-3d\Scatter.js" />
+    <Content Include="code\js\es-modules\parts-3d\Series.js" />
+    <Content Include="code\js\es-modules\parts-3d\SVGRenderer.js" />
+    <Content Include="code\js\es-modules\parts-3d\VMLRenderer.js" />
+    <Content Include="code\js\es-modules\parts-gantt\gantt.js" />
+    <Content Include="code\js\es-modules\parts-gantt\grid-axis.js" />
+    <Content Include="code\js\es-modules\parts-map\ColorAxis.js" />
+    <Content Include="code\js\es-modules\parts-map\ColorSeriesMixin.js" />
+    <Content Include="code\js\es-modules\parts-map\GeoJSON.js" />
+    <Content Include="code\js\es-modules\parts-map\HeatmapIntro.js" />
+    <Content Include="code\js\es-modules\parts-map\HeatmapSeries.js" />
+    <Content Include="code\js\es-modules\parts-map\Intro.js" />
+    <Content Include="code\js\es-modules\parts-map\IntroMapModule.js" />
+    <Content Include="code\js\es-modules\parts-map\Map.js" />
+    <Content Include="code\js\es-modules\parts-map\MapAxis.js" />
+    <Content Include="code\js\es-modules\parts-map\MapBubbleSeries.js" />
+    <Content Include="code\js\es-modules\parts-map\MapLineSeries.js" />
+    <Content Include="code\js\es-modules\parts-map\MapNavigation.js" />
+    <Content Include="code\js\es-modules\parts-map\MapPointer.js" />
+    <Content Include="code\js\es-modules\parts-map\MapPointSeries.js" />
+    <Content Include="code\js\es-modules\parts-map\MapSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\AreaRangeSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\AreaSplineRangeSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\BoxPlotSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\BubbleSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\ColumnRangeSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\ErrorBarSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\GaugeSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\Intro.js" />
+    <Content Include="code\js\es-modules\parts-more\Pane.js" />
+    <Content Include="code\js\es-modules\parts-more\Polar.js" />
+    <Content Include="code\js\es-modules\parts-more\PolygonSeries.js" />
+    <Content Include="code\js\es-modules\parts-more\RadialAxis.js" />
+    <Content Include="code\js\es-modules\parts-more\WaterfallSeries.js" />
+    <Content Include="code\js\es-modules\parts.js" />
+    <Content Include="code\js\es-modules\parts\AreaSeries.js" />
+    <Content Include="code\js\es-modules\parts\AreaSplineSeries.js" />
+    <Content Include="code\js\es-modules\parts\Axis.js" />
+    <Content Include="code\js\es-modules\parts\BarSeries.js" />
+    <Content Include="code\js\es-modules\parts\CandlestickSeries.js" />
+    <Content Include="code\js\es-modules\parts\Chart.js" />
+    <Content Include="code\js\es-modules\parts\Color.js" />
+    <Content Include="code\js\es-modules\parts\ColumnSeries.js" />
+    <Content Include="code\js\es-modules\parts\DataGrouping.js" />
+    <Content Include="code\js\es-modules\parts\DataLabels.js" />
+    <Content Include="code\js\es-modules\parts\DateTimeAxis.js" />
+    <Content Include="code\js\es-modules\parts\Dynamics.js" />
+    <Content Include="code\js\es-modules\parts\FlagsSeries.js" />
+    <Content Include="code\js\es-modules\parts\Globals.js" />
+    <Content Include="code\js\es-modules\parts\Html.js" />
+    <Content Include="code\js\es-modules\parts\Interaction.js" />
+    <Content Include="code\js\es-modules\parts\Legend.js" />
+    <Content Include="code\js\es-modules\parts\LogarithmicAxis.js" />
+    <Content Include="code\js\es-modules\parts\MSPointer.js" />
+    <Content Include="code\js\es-modules\parts\Navigator.js" />
+    <Content Include="code\js\es-modules\parts\OHLCSeries.js" />
+    <Content Include="code\js\es-modules\parts\Options.js" />
+    <Content Include="code\js\es-modules\parts\OrdinalAxis.js" />
+    <Content Include="code\js\es-modules\parts\PieSeries.js" />
+    <Content Include="code\js\es-modules\parts\PlotBandSeries.experimental.js" />
+    <Content Include="code\js\es-modules\parts\PlotLineOrBand.js" />
+    <Content Include="code\js\es-modules\parts\Point.js" />
+    <Content Include="code\js\es-modules\parts\Pointer.js" />
+    <Content Include="code\js\es-modules\parts\RangeSelector.js" />
+    <Content Include="code\js\es-modules\parts\Responsive.js" />
+    <Content Include="code\js\es-modules\parts\ScatterSeries.js" />
+    <Content Include="code\js\es-modules\parts\ScrollablePlotArea.js" />
+    <Content Include="code\js\es-modules\parts\Scrollbar.js" />
+    <Content Include="code\js\es-modules\parts\Series.js" />
+    <Content Include="code\js\es-modules\parts\SplineSeries.js" />
+    <Content Include="code\js\es-modules\parts\Stacking.js" />
+    <Content Include="code\js\es-modules\parts\StockChart.js" />
+    <Content Include="code\js\es-modules\parts\SvgRenderer.js" />
+    <Content Include="code\js\es-modules\parts\Tick.js" />
+    <Content Include="code\js\es-modules\parts\Time.js" />
+    <Content Include="code\js\es-modules\parts\Tooltip.js" />
+    <Content Include="code\js\es-modules\parts\TouchPointer.js" />
+    <Content Include="code\js\es-modules\parts\Utilities.js" />
+    <Content Include="code\js\es-modules\supplemental.docs.js" />
+    <Content Include="code\js\es-modules\themes\avocado.js" />
+    <Content Include="code\js\es-modules\themes\dark-blue.js" />
+    <Content Include="code\js\es-modules\themes\dark-green.js" />
+    <Content Include="code\js\es-modules\themes\dark-unica.js" />
+    <Content Include="code\js\es-modules\themes\gray.js" />
+    <Content Include="code\js\es-modules\themes\grid-light.js" />
+    <Content Include="code\js\es-modules\themes\grid.js" />
+    <Content Include="code\js\es-modules\themes\sand-signika.js" />
+    <Content Include="code\js\es-modules\themes\skies.js" />
+    <Content Include="code\js\es-modules\themes\sunset.js" />
+    <Content Include="code\js\highcharts-3d.js" />
+    <Content Include="code\js\highcharts-3d.src.js" />
+    <Content Include="code\js\highcharts-more.js" />
+    <Content Include="code\js\highcharts-more.src.js" />
+    <Content Include="code\js\highcharts.js" />
+    <Content Include="code\js\highcharts.src.js" />
+    <Content Include="code\js\modules\accessibility.js" />
+    <Content Include="code\js\modules\accessibility.src.js" />
+    <Content Include="code\js\modules\annotations.js" />
+    <Content Include="code\js\modules\annotations.src.js" />
+    <Content Include="code\js\modules\boost-canvas.js" />
+    <Content Include="code\js\modules\boost-canvas.src.js" />
+    <Content Include="code\js\modules\boost.js" />
+    <Content Include="code\js\modules\boost.src.js" />
+    <Content Include="code\js\modules\broken-axis.js" />
+    <Content Include="code\js\modules\broken-axis.src.js" />
+    <Content Include="code\js\modules\bullet.js" />
+    <Content Include="code\js\modules\bullet.src.js" />
+    <Content Include="code\js\modules\data.js" />
+    <Content Include="code\js\modules\data.src.js" />
+    <Content Include="code\js\modules\drag-panes.js" />
+    <Content Include="code\js\modules\drag-panes.src.js" />
+    <Content Include="code\js\modules\drilldown.js" />
+    <Content Include="code\js\modules\drilldown.src.js" />
+    <Content Include="code\js\modules\export-data.js" />
+    <Content Include="code\js\modules\export-data.src.js" />
+    <Content Include="code\js\modules\exporting.js" />
+    <Content Include="code\js\modules\exporting.src.js" />
+    <Content Include="code\js\modules\funnel.js" />
+    <Content Include="code\js\modules\funnel.src.js" />
+    <Content Include="code\js\modules\gantt.js" />
+    <Content Include="code\js\modules\gantt.src.js" />
+    <Content Include="code\js\modules\grid-axis.js" />
+    <Content Include="code\js\modules\grid-axis.src.js" />
+    <Content Include="code\js\modules\heatmap.js" />
+    <Content Include="code\js\modules\heatmap.src.js" />
+    <Content Include="code\js\modules\histogram-bellcurve.js" />
+    <Content Include="code\js\modules\histogram-bellcurve.src.js" />
+    <Content Include="code\js\modules\item-series.js" />
+    <Content Include="code\js\modules\item-series.src.js" />
+    <Content Include="code\js\modules\no-data-to-display.js" />
+    <Content Include="code\js\modules\no-data-to-display.src.js" />
+    <Content Include="code\js\modules\offline-exporting.js" />
+    <Content Include="code\js\modules\offline-exporting.src.js" />
+    <Content Include="code\js\modules\oldie.js" />
+    <Content Include="code\js\modules\oldie.src.js" />
+    <Content Include="code\js\modules\overlapping-datalabels.js" />
+    <Content Include="code\js\modules\overlapping-datalabels.src.js" />
+    <Content Include="code\js\modules\parallel-coordinates.js" />
+    <Content Include="code\js\modules\parallel-coordinates.src.js" />
+    <Content Include="code\js\modules\pareto.js" />
+    <Content Include="code\js\modules\pareto.src.js" />
+    <Content Include="code\js\modules\pattern-fill.js" />
+    <Content Include="code\js\modules\pattern-fill.src.js" />
+    <Content Include="code\js\modules\sankey.js" />
+    <Content Include="code\js\modules\sankey.src.js" />
+    <Content Include="code\js\modules\series-label.js" />
+    <Content Include="code\js\modules\series-label.src.js" />
+    <Content Include="code\js\modules\solid-gauge.js" />
+    <Content Include="code\js\modules\solid-gauge.src.js" />
+    <Content Include="code\js\modules\static-scale.js" />
+    <Content Include="code\js\modules\static-scale.src.js" />
+    <Content Include="code\js\modules\stock.js" />
+    <Content Include="code\js\modules\stock.src.js" />
+    <Content Include="code\js\modules\streamgraph.js" />
+    <Content Include="code\js\modules\streamgraph.src.js" />
+    <Content Include="code\js\modules\sunburst.js" />
+    <Content Include="code\js\modules\sunburst.src.js" />
+    <Content Include="code\js\modules\tilemap.js" />
+    <Content Include="code\js\modules\tilemap.src.js" />
+    <Content Include="code\js\modules\treemap.js" />
+    <Content Include="code\js\modules\treemap.src.js" />
+    <Content Include="code\js\modules\variable-pie.js" />
+    <Content Include="code\js\modules\variable-pie.src.js" />
+    <Content Include="code\js\modules\variwide.js" />
+    <Content Include="code\js\modules\variwide.src.js" />
+    <Content Include="code\js\modules\vector.js" />
+    <Content Include="code\js\modules\vector.src.js" />
+    <Content Include="code\js\modules\windbarb.js" />
+    <Content Include="code\js\modules\windbarb.src.js" />
+    <Content Include="code\js\modules\wordcloud.js" />
+    <Content Include="code\js\modules\wordcloud.src.js" />
+    <Content Include="code\js\modules\xrange.js" />
+    <Content Include="code\js\modules\xrange.src.js" />
+    <Content Include="code\js\themes\avocado.js" />
+    <Content Include="code\js\themes\avocado.src.js" />
+    <Content Include="code\js\themes\dark-blue.js" />
+    <Content Include="code\js\themes\dark-blue.src.js" />
+    <Content Include="code\js\themes\dark-green.js" />
+    <Content Include="code\js\themes\dark-green.src.js" />
+    <Content Include="code\js\themes\dark-unica.js" />
+    <Content Include="code\js\themes\dark-unica.src.js" />
+    <Content Include="code\js\themes\gray.js" />
+    <Content Include="code\js\themes\gray.src.js" />
+    <Content Include="code\js\themes\grid-light.js" />
+    <Content Include="code\js\themes\grid-light.src.js" />
+    <Content Include="code\js\themes\grid.js" />
+    <Content Include="code\js\themes\grid.src.js" />
+    <Content Include="code\js\themes\sand-signika.js" />
+    <Content Include="code\js\themes\sand-signika.src.js" />
+    <Content Include="code\js\themes\skies.js" />
+    <Content Include="code\js\themes\skies.src.js" />
+    <Content Include="code\js\themes\sunset.js" />
+    <Content Include="code\js\themes\sunset.src.js" />
+    <Content Include="code\lib\canvg.js" />
+    <Content Include="code\lib\canvg.src.js" />
+    <Content Include="code\lib\jspdf.js" />
+    <Content Include="code\lib\jspdf.src.js" />
+    <Content Include="code\lib\rgbcolor.js" />
+    <Content Include="code\lib\rgbcolor.src.js" />
+    <Content Include="code\lib\svg2pdf.js" />
+    <Content Include="code\lib\svg2pdf.src.js" />
+    <Content Include="code\modules\accessibility.js" />
+    <Content Include="code\modules\accessibility.src.js" />
+    <Content Include="code\modules\annotations.js" />
+    <Content Include="code\modules\annotations.src.js" />
+    <Content Include="code\modules\boost-canvas.js" />
+    <Content Include="code\modules\boost-canvas.src.js" />
+    <Content Include="code\modules\boost.js" />
+    <Content Include="code\modules\boost.src.js" />
+    <Content Include="code\modules\broken-axis.js" />
+    <Content Include="code\modules\broken-axis.src.js" />
+    <Content Include="code\modules\bullet.js" />
+    <Content Include="code\modules\bullet.src.js" />
+    <Content Include="code\modules\data.js" />
+    <Content Include="code\modules\data.src.js" />
+    <Content Include="code\modules\drag-panes.js" />
+    <Content Include="code\modules\drag-panes.src.js" />
+    <Content Include="code\modules\drilldown.js" />
+    <Content Include="code\modules\drilldown.src.js" />
+    <Content Include="code\modules\export-data.js" />
+    <Content Include="code\modules\export-data.src.js" />
+    <Content Include="code\modules\exporting.js" />
+    <Content Include="code\modules\exporting.src.js" />
+    <Content Include="code\modules\funnel.js" />
+    <Content Include="code\modules\funnel.src.js" />
+    <Content Include="code\modules\gantt.js" />
+    <Content Include="code\modules\gantt.src.js" />
+    <Content Include="code\modules\grid-axis.js" />
+    <Content Include="code\modules\grid-axis.src.js" />
+    <Content Include="code\modules\heatmap.js" />
+    <Content Include="code\modules\heatmap.src.js" />
+    <Content Include="code\modules\histogram-bellcurve.js" />
+    <Content Include="code\modules\histogram-bellcurve.src.js" />
+    <Content Include="code\modules\item-series.js" />
+    <Content Include="code\modules\item-series.src.js" />
+    <Content Include="code\modules\no-data-to-display.js" />
+    <Content Include="code\modules\no-data-to-display.src.js" />
+    <Content Include="code\modules\offline-exporting.js" />
+    <Content Include="code\modules\offline-exporting.src.js" />
+    <Content Include="code\modules\oldie.js" />
+    <Content Include="code\modules\oldie.src.js" />
+    <Content Include="code\modules\overlapping-datalabels.js" />
+    <Content Include="code\modules\overlapping-datalabels.src.js" />
+    <Content Include="code\modules\parallel-coordinates.js" />
+    <Content Include="code\modules\parallel-coordinates.src.js" />
+    <Content Include="code\modules\pareto.js" />
+    <Content Include="code\modules\pareto.src.js" />
+    <Content Include="code\modules\pattern-fill.js" />
+    <Content Include="code\modules\pattern-fill.src.js" />
+    <Content Include="code\modules\sankey.js" />
+    <Content Include="code\modules\sankey.src.js" />
+    <Content Include="code\modules\series-label.js" />
+    <Content Include="code\modules\series-label.src.js" />
+    <Content Include="code\modules\solid-gauge.js" />
+    <Content Include="code\modules\solid-gauge.src.js" />
+    <Content Include="code\modules\static-scale.js" />
+    <Content Include="code\modules\static-scale.src.js" />
+    <Content Include="code\modules\stock.js" />
+    <Content Include="code\modules\stock.src.js" />
+    <Content Include="code\modules\streamgraph.js" />
+    <Content Include="code\modules\streamgraph.src.js" />
+    <Content Include="code\modules\sunburst.js" />
+    <Content Include="code\modules\sunburst.src.js" />
+    <Content Include="code\modules\tilemap.js" />
+    <Content Include="code\modules\tilemap.src.js" />
+    <Content Include="code\modules\treemap.js" />
+    <Content Include="code\modules\treemap.src.js" />
+    <Content Include="code\modules\variable-pie.js" />
+    <Content Include="code\modules\variable-pie.src.js" />
+    <Content Include="code\modules\variwide.js" />
+    <Content Include="code\modules\variwide.src.js" />
+    <Content Include="code\modules\vector.js" />
+    <Content Include="code\modules\vector.src.js" />
+    <Content Include="code\modules\windbarb.js" />
+    <Content Include="code\modules\windbarb.src.js" />
+    <Content Include="code\modules\wordcloud.js" />
+    <Content Include="code\modules\wordcloud.src.js" />
+    <Content Include="code\modules\xrange.js" />
+    <Content Include="code\modules\xrange.src.js" />
+    <Content Include="code\readme.txt" />
+    <Content Include="code\themes\avocado.js" />
+    <Content Include="code\themes\avocado.src.js" />
+    <Content Include="code\themes\dark-blue.js" />
+    <Content Include="code\themes\dark-blue.src.js" />
+    <Content Include="code\themes\dark-green.js" />
+    <Content Include="code\themes\dark-green.src.js" />
+    <Content Include="code\themes\dark-unica.js" />
+    <Content Include="code\themes\dark-unica.src.js" />
+    <Content Include="code\themes\gray.js" />
+    <Content Include="code\themes\gray.src.js" />
+    <Content Include="code\themes\grid-light.js" />
+    <Content Include="code\themes\grid-light.src.js" />
+    <Content Include="code\themes\grid.js" />
+    <Content Include="code\themes\grid.src.js" />
+    <Content Include="code\themes\sand-signika.js" />
+    <Content Include="code\themes\sand-signika.src.js" />
+    <Content Include="code\themes\skies.js" />
+    <Content Include="code\themes\skies.src.js" />
+    <Content Include="code\themes\sunset.js" />
+    <Content Include="code\themes\sunset.src.js" />
+    <Content Include="css\animate.css" />
+    <Content Include="css\bootstrap.min.css" />
+    <Content Include="css\degradado.css" />
+    <Content Include="css\demo.css" />
+    <Content Include="css\estilo_popup.css" />
+    <Content Include="css\estilo_popup2.css" />
+    <Content Include="css\jquery-ui.css" />
+    <Content Include="css\jquery-ui2.css" />
+    <Content Include="css\jquery-ui3.css" />
+    <Content Include="css\jquery-ui4.css" />
+    <Content Include="css\jquery.treetable.css" />
+    <Content Include="css\rmodal.css" />
+    <Content Include="css\screen.css" />
+    <Content Include="css\shell10.css" />
+    <Content Include="css\shell11.css" />
+    <Content Include="css\shell12.css" />
+    <Content Include="css\shell2.css" />
+    <Content Include="css\shell3.css" />
+    <Content Include="css\shell4.css" />
+    <Content Include="css\shell6.css" />
+    <Content Include="css\style5.css" />
+    <Content Include="css\estilo1.css" />
+    <Content Include="css\treetable.css" />
+    <Content Include="css\wickedpicker.min.css" />
+    <Content Include="img\3.png" />
+    <Content Include="img\3a.png" />
+    <Content Include="img\3b.png" />
+    <Content Include="img\4.png" />
+    <Content Include="img\4a.png" />
+    <Content Include="img\4b.png" />
+    <Content Include="img\5.png" />
+    <Content Include="img\7.png" />
+    <Content Include="img\7a.png" />
+    <Content Include="img\7b.png" />
+    <Content Include="img\add.png" />
+    <Content Include="img\agencias\log1.png" />
+    <Content Include="img\agencias\log10.png" />
+    <Content Include="img\agencias\log11.png" />
+    <Content Include="img\agencias\log12.png" />
+    <Content Include="img\agencias\log2.png" />
+    <Content Include="img\agencias\log3.png" />
+    <Content Include="img\agencias\log4.png" />
+    <Content Include="img\agencias\log5.png" />
+    <Content Include="img\agencias\log50.png" />
+    <Content Include="img\agencias\log51.png" />
+    <Content Include="img\agencias\log6.png" />
+    <Content Include="img\agencias\log7.png" />
+    <Content Include="img\agencias\log8.png" />
+    <Content Include="img\agencias\log9.png" />
+    <Content Include="img\alerta1.png" />
+    <Content Include="img\alerta2.png" />
+    <Content Include="img\botonx.png" />
+    <Content Include="img\bullets\1.png" />
+    <Content Include="img\bullets\10.png" />
+    <Content Include="img\bullets\11.png" />
+    <Content Include="img\bullets\12.png" />
+    <Content Include="img\bullets\13.png" />
+    <Content Include="img\bullets\14.png" />
+    <Content Include="img\bullets\15.png" />
+    <Content Include="img\bullets\2.png" />
+    <Content Include="img\bullets\3.png" />
+    <Content Include="img\bullets\4.png" />
+    <Content Include="img\bullets\5.png" />
+    <Content Include="img\bullets\6.png" />
+    <Content Include="img\bullets\7.png" />
+    <Content Include="img\bullets\8.png" />
+    <Content Include="img\bullets\9.png" />
+    <Content Include="img\cambiar.png" />
+    <Content Include="img\circle1.gif" />
+    <Content Include="img\circle2.gif" />
+    <Content Include="img\circle3.gif" />
+    <Content Include="img\consulta.png" />
+    <Content Include="img\enviar.png" />
+    <Content Include="img\enviar_glass.png" />
+    <Content Include="img\equis2.png" />
+    <Content Include="img\excel7.png" />
+    <Content Include="img\exp1.png" />
+    <Content Include="img\export.png" />
+    <Content Include="img\fondo2.png" />
+    <Content Include="img\fondos\chrys50.png" />
+    <Content Include="img\fondos\chrys51.png" />
+    <Content Include="img\fondos\fondo.png" />
+    <Content Include="img\fondos\fondo1.png" />
+    <Content Include="img\fondos\fondo2.png" />
+    <Content Include="img\fondos\fondo3.png" />
+    <Content Include="img\fondos\fondo4.png" />
+    <Content Include="img\fondos\fondo5.jpg" />
+    <Content Include="img\fondos\fondo6.png" />
+    <Content Include="img\fondos\fondo7.png" />
+    <Content Include="img\fondos\fondo8.png" />
+    <Content Include="img\fondos\fondo9.png" />
+    <Content Include="img\fondos\ford10.png" />
+    <Content Include="img\fondos\ford20.png" />
+    <Content Include="img\fondos\kya50.png" />
+    <Content Include="img\fondos\kya51.png" />
+    <Content Include="img\fondos\mit1.png" />
+    <Content Include="img\fondos\mit2.png" />
+    <Content Include="img\fuentes\f1.png" />
+    <Content Include="img\fuentes\f10.png" />
+    <Content Include="img\fuentes\f11.png" />
+    <Content Include="img\fuentes\f12.png" />
+    <Content Include="img\fuentes\f13.png" />
+    <Content Include="img\fuentes\f14.png" />
+    <Content Include="img\fuentes\f15.png" />
+    <Content Include="img\fuentes\f16.png" />
+    <Content Include="img\fuentes\f17.png" />
+    <Content Include="img\fuentes\f18.png" />
+    <Content Include="img\fuentes\f19.png" />
+    <Content Include="img\fuentes\f2.png" />
+    <Content Include="img\fuentes\f20.png" />
+    <Content Include="img\fuentes\f3.png" />
+    <Content Include="img\fuentes\f4.png" />
+    <Content Include="img\fuentes\f5.png" />
+    <Content Include="img\fuentes\f6.png" />
+    <Content Include="img\fuentes\f7.png" />
+    <Content Include="img\fuentes\f8.png" />
+    <Content Include="img\fuentes\f9.png" />
+    <Content Include="img\imagen.png" />
+    <Content Include="img\images\back\bg-table-thead.png" />
+    <Content Include="img\images\back\collapse-light.png" />
+    <Content Include="img\images\back\collapse.png" />
+    <Content Include="img\images\back\expand-light.png" />
+    <Content Include="img\images\back\expand.png" />
+    <Content Include="img\images\back\file.png" />
+    <Content Include="img\images\back\folder.png" />
+    <Content Include="img\images\bg-table-thead.png" />
+    <Content Include="img\images\collapse-light.png" />
+    <Content Include="img\images\collapse.png" />
+    <Content Include="img\images\expand-light.png" />
+    <Content Include="img\images\expand.png" />
+    <Content Include="img\images\file.png" />
+    <Content Include="img\images\folder.png" />
+    <Content Include="img\lasfuentes\b1.png" />
+    <Content Include="img\lasfuentes\b10.png" />
+    <Content Include="img\lasfuentes\b11.png" />
+    <Content Include="img\lasfuentes\b12.png" />
+    <Content Include="img\lasfuentes\b13.png" />
+    <Content Include="img\lasfuentes\b14.png" />
+    <Content Include="img\lasfuentes\b15.png" />
+    <Content Include="img\lasfuentes\b16.png" />
+    <Content Include="img\lasfuentes\b17.png" />
+    <Content Include="img\lasfuentes\b18.png" />
+    <Content Include="img\lasfuentes\b19.png" />
+    <Content Include="img\lasfuentes\b2.png" />
+    <Content Include="img\lasfuentes\b20.png" />
+    <Content Include="img\lasfuentes\b3.png" />
+    <Content Include="img\lasfuentes\b4.png" />
+    <Content Include="img\lasfuentes\b5.png" />
+    <Content Include="img\lasfuentes\b6.png" />
+    <Content Include="img\lasfuentes\b7.png" />
+    <Content Include="img\lasfuentes\b8.png" />
+    <Content Include="img\lasfuentes\b9.png" />
+    <Content Include="img\log9.png" />
+    <Content Include="img\logovolks.png" />
+    <Content Include="img\logo_group.png" />
+    <Content Include="img\marcalogos\alfa_romeo.png" />
+    <Content Include="img\marcalogos\chevrolet.png" />
+    <Content Include="img\marcalogos\chrysler.png" />
+    <Content Include="img\marcalogos\ford.png" />
+    <Content Include="img\marcalogos\kia.png" />
+    <Content Include="img\marcalogos\mercedes.png" />
+    <Content Include="img\marcalogos\mitsubishi.png" />
+    <Content Include="img\marcalogos\nissan.png" />
+    <Content Include="img\marcalogos\seat.png" />
+    <Content Include="img\marcalogos\volkswagen.png" />
+    <Content Include="img\otro3.png" />
+    <Content Include="img\plantillas\alfaromeo2.jpg" />
+    <Content Include="img\plantillas\android.png" />
+    <Content Include="img\plantillas\chevrolet.jpg" />
+    <Content Include="img\plantillas\chrysler.jpg" />
+    <Content Include="img\plantillas\chrysler2.jpg" />
+    <Content Include="img\plantillas\facebook_icon.png" />
+    <Content Include="img\plantillas\ford.jpg" />
+    <Content Include="img\plantillas\ford2.jpg" />
+    <Content Include="img\plantillas\ios.png" />
+    <Content Include="img\plantillas\kia.jpg" />
+    <Content Include="img\plantillas\kia2.jpg" />
+    <Content Include="img\plantillas\mercedes.jpg" />
+    <Content Include="img\plantillas\mercedes2.jpg" />
+    <Content Include="img\plantillas\mg2.jpg" />
+    <Content Include="img\plantillas\mitsubishi.jpg" />
+    <Content Include="img\plantillas\nissan2.jpg" />
+    <Content Include="img\plantillas\seat.jpg" />
+    <Content Include="img\plantillas\seat2.jpg" />
+    <Content Include="img\plantillas\volkswagen.jpg" />
+    <Content Include="img\plantillas\volkswagen2.jpg" />
+    <Content Include="img\plantilla_volks.png" />
+    <Content Include="img\pop\3.png" />
+    <Content Include="img\pop\3a.png" />
+    <Content Include="img\pop\3b.png" />
+    <Content Include="img\pop\4.png" />
+    <Content Include="img\pop\4a.png" />
+    <Content Include="img\pop\4b.png" />
+    <Content Include="img\pop\7.png" />
+    <Content Include="img\pop\7a.png" />
+    <Content Include="img\pop\7b.png" />
+    <Content Include="img\postventa.png" />
+    <Content Include="img\promos\13_03_2017_02_34.png" />
+    <Content Include="img\promos\13_03_2017_02_37.png" />
+    <Content Include="img\promos\13_03_2017_02_40.png" />
+    <Content Include="img\promos\13_03_2017_02_44.png" />
+    <Content Include="img\promos\13_03_2017_02_48.png" />
+    <Content Include="img\promos\13_03_2017_02_49.png" />
+    <Content Include="img\promos\13_03_2017_02_52.png" />
+    <Content Include="img\promos\13_03_2017_02_53.png" />
+    <Content Include="img\promos\13_03_2017_03_18.png" />
+    <Content Include="img\promos\13_03_2017_03_28.png" />
+    <Content Include="img\promos\13_03_2017_03_34.png" />
+    <Content Include="img\promos\13_03_2017_03_41.png" />
+    <Content Include="img\promos\13_03_2017_03_47.png" />
+    <Content Include="img\promos\17_10_2018_11_26.png" />
+    <Content Include="img\promos\17_10_2018_11_41.png" />
+    <Content Include="img\quick.png" />
+    <Content Include="img\remove.png" />
+    <Content Include="img\resp\b1.png" />
+    <Content Include="img\resp\b10.png" />
+    <Content Include="img\resp\b2.png" />
+    <Content Include="img\resp\b3.png" />
+    <Content Include="img\resp\b4.png" />
+    <Content Include="img\resp\b5.png" />
+    <Content Include="img\resp\b6.png" />
+    <Content Include="img\resp\b7.png" />
+    <Content Include="img\resp\b8.png" />
+    <Content Include="img\resp\b9.png" />
+    <Content Include="img\resp\email.png" />
+    <Content Include="img\resp\estrella.png" />
+    <Content Include="img\resp\face1.png" />
+    <Content Include="img\resp\face2.png" />
+    <Content Include="img\resp\face3.png" />
+    <Content Include="img\resp\face4.png" />
+    <Content Include="img\resp\face5.png" />
+    <Content Include="img\resp\face6.png" />
+    <Content Include="img\resp\face7.png" />
+    <Content Include="img\resp\face8.png" />
+    <Content Include="img\resp\m0.png" />
+    <Content Include="img\resp\m1.png" />
+    <Content Include="img\resp\m10.png" />
+    <Content Include="img\resp\m2.png" />
+    <Content Include="img\resp\m3.png" />
+    <Content Include="img\resp\m4.png" />
+    <Content Include="img\resp\m5.png" />
+    <Content Include="img\resp\m6.png" />
+    <Content Include="img\resp\m7.png" />
+    <Content Include="img\resp\m8.png" />
+    <Content Include="img\resp\m9.png" />
+    <Content Include="img\resp\n0.png" />
+    <Content Include="img\resp\n1.png" />
+    <Content Include="img\resp\n10.png" />
+    <Content Include="img\resp\n2.png" />
+    <Content Include="img\resp\n3.png" />
+    <Content Include="img\resp\n4.png" />
+    <Content Include="img\resp\n5.png" />
+    <Content Include="img\resp\n6.png" />
+    <Content Include="img\resp\n7.png" />
+    <Content Include="img\resp\n8.png" />
+    <Content Include="img\resp\n9.png" />
+    <Content Include="img\resp\s1.png" />
+    <Content Include="img\resp\s2.png" />
+    <Content Include="img\resp\s3.png" />
+    <Content Include="img\resp\s4.png" />
+    <Content Include="img\resp\s5.png" />
+    <Content Include="img\resp\telefono.png" />
+    <Content Include="img\seguimiento.png" />
+    <Content Include="img\sortdown.png" />
+    <Content Include="img\sortup.png" />
+    <Content Include="img\sup.png" />
+    <Content Include="img\textbox.png" />
+    <Content Include="img\ubi1\a1.jpg" />
+    <Content Include="img\ubi1\a10.jpg" />
+    <Content Include="img\ubi1\a10b.jpg" />
+    <Content Include="img\ubi1\a11.jpg" />
+    <Content Include="img\ubi1\a11b.jpg" />
+    <Content Include="img\ubi1\a12.jpg" />
+    <Content Include="img\ubi1\a12b.jpg" />
+    <Content Include="img\ubi1\a13.jpg" />
+    <Content Include="img\ubi1\a13b.jpg" />
+    <Content Include="img\ubi1\a14.jpg" />
+    <Content Include="img\ubi1\a14b.jpg" />
+    <Content Include="img\ubi1\a15.jpg" />
+    <Content Include="img\ubi1\a15b.jpg" />
+    <Content Include="img\ubi1\a16.jpg" />
+    <Content Include="img\ubi1\a16b.jpg" />
+    <Content Include="img\ubi1\a17.jpg" />
+    <Content Include="img\ubi1\a17b.jpg" />
+    <Content Include="img\ubi1\a18.jpg" />
+    <Content Include="img\ubi1\a18b.jpg" />
+    <Content Include="img\ubi1\a19.jpg" />
+    <Content Include="img\ubi1\a19b.jpg" />
+    <Content Include="img\ubi1\a1b.jpg" />
+    <Content Include="img\ubi1\a2.jpg" />
+    <Content Include="img\ubi1\a20.jpg" />
+    <Content Include="img\ubi1\a20b.jpg" />
+    <Content Include="img\ubi1\a21.png" />
+    <Content Include="img\ubi1\a21b.png" />
+    <Content Include="img\ubi1\a2b.jpg" />
+    <Content Include="img\ubi1\a3.jpg" />
+    <Content Include="img\ubi1\a3b.jpg" />
+    <Content Include="img\ubi1\a4.jpg" />
+    <Content Include="img\ubi1\a4b.jpg" />
+    <Content Include="img\ubi1\a5.jpg" />
+    <Content Include="img\ubi1\a5b.jpg" />
+    <Content Include="img\ubi1\a6.jpg" />
+    <Content Include="img\ubi1\a6b.jpg" />
+    <Content Include="img\ubi1\a7.jpg" />
+    <Content Include="img\ubi1\a7b.jpg" />
+    <Content Include="img\ubi1\a8.jpg" />
+    <Content Include="img\ubi1\a8b.jpg" />
+    <Content Include="img\ubi1\a9.jpg" />
+    <Content Include="img\ubi1\a9b.jpg" />
+    <Content Include="img\ui-icons_222222_256x240.png" />
+    <Content Include="img\ui-icons_2e83ff_256x240.png" />
+    <Content Include="img\ui-icons_444444_256x240.png" />
+    <Content Include="img\ui-icons_454545_256x240.png" />
+    <Content Include="img\ui-icons_555555_256x240.png" />
+    <Content Include="img\ui-icons_777620_256x240.png" />
+    <Content Include="img\ui-icons_777777_256x240.png" />
+    <Content Include="img\ui-icons_888888_256x240.png" />
+    <Content Include="img\ui-icons_cc0000_256x240.png" />
+    <Content Include="img\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="img\ui-icons_ffffff_256x240.png" />
+    <Content Include="img\venta.png" />
+    <Content Include="img\wally5.png" />
+    <Content Include="index.aspx" />
+    <Content Include="js\dark-green.js" />
+    <Content Include="js\data3.js" />
+    <Content Include="js\drilldown3.js" />
+    <Content Include="js\exporting.js" />
+    <Content Include="js\exporting2.js" />
+    <Content Include="js\exporting5.js" />
+    <Content Include="js\filters.js" />
+    <Content Include="js\highcharts-3d.js" />
+    <Content Include="js\highcharts.js" />
+    <Content Include="js\highcharts2.js" />
+    <Content Include="js\highcharts3.js" />
+    <Content Include="js\highcharts5.js" />
+    <Content Include="js\jquery-1.10.2.js" />
+    <Content Include="js\jquery-1.11.3.min.js" />
+    <Content Include="js\jquery-3.3.1.js" />
+    <Content Include="js\jquery-3.6.0.js" />
+    <Content Include="js\jquery-ui.js" />
+    <Content Include="js\jquery-ui2.js" />
+    <Content Include="js\jquery-ui3.js" />
+    <Content Include="js\jquery-ui4.js" />
+    <Content Include="js\jquery.min.js" />
+    <Content Include="js\jquery.reveal.js" />
+    <Content Include="js\plugin_popup.js" />
+    <Content Include="js\rmodal.js" />
+    <Content Include="js\treetable.js" />
+    <Content Include="js\wickedpicker.min.js" />
+    <Content Include="code\css\highcharts.scss" />
+    <Content Include="code\highcharts-3d.js.map" />
+    <Content Include="code\highcharts-more.js.map" />
+    <Content Include="code\highcharts.js.map" />
+    <Content Include="code\js\highcharts-3d.js.map" />
+    <Content Include="code\js\highcharts-more.js.map" />
+    <Content Include="code\js\highcharts.js.map" />
+    <Content Include="code\js\modules\accessibility.js.map" />
+    <Content Include="code\js\modules\annotations.js.map" />
+    <Content Include="code\js\modules\boost-canvas.js.map" />
+    <Content Include="code\js\modules\boost.js.map" />
+    <Content Include="code\js\modules\broken-axis.js.map" />
+    <Content Include="code\js\modules\bullet.js.map" />
+    <Content Include="code\js\modules\data.js.map" />
+    <Content Include="code\js\modules\drag-panes.js.map" />
+    <Content Include="code\js\modules\drilldown.js.map" />
+    <Content Include="code\js\modules\export-data.js.map" />
+    <Content Include="code\js\modules\exporting.js.map" />
+    <Content Include="code\js\modules\funnel.js.map" />
+    <Content Include="code\js\modules\gantt.js.map" />
+    <Content Include="code\js\modules\grid-axis.js.map" />
+    <Content Include="code\js\modules\heatmap.js.map" />
+    <Content Include="code\js\modules\histogram-bellcurve.js.map" />
+    <Content Include="code\js\modules\item-series.js.map" />
+    <Content Include="code\js\modules\no-data-to-display.js.map" />
+    <Content Include="code\js\modules\offline-exporting.js.map" />
+    <Content Include="code\js\modules\oldie.js.map" />
+    <Content Include="code\js\modules\overlapping-datalabels.js.map" />
+    <Content Include="code\js\modules\parallel-coordinates.js.map" />
+    <Content Include="code\js\modules\pareto.js.map" />
+    <Content Include="code\js\modules\pattern-fill.js.map" />
+    <Content Include="code\js\modules\sankey.js.map" />
+    <Content Include="code\js\modules\series-label.js.map" />
+    <Content Include="code\js\modules\solid-gauge.js.map" />
+    <Content Include="code\js\modules\static-scale.js.map" />
+    <Content Include="code\js\modules\stock.js.map" />
+    <Content Include="code\js\modules\streamgraph.js.map" />
+    <Content Include="code\js\modules\sunburst.js.map" />
+    <Content Include="code\js\modules\tilemap.js.map" />
+    <Content Include="code\js\modules\treemap.js.map" />
+    <Content Include="code\js\modules\variable-pie.js.map" />
+    <Content Include="code\js\modules\variwide.js.map" />
+    <Content Include="code\js\modules\vector.js.map" />
+    <Content Include="code\js\modules\windbarb.js.map" />
+    <Content Include="code\js\modules\wordcloud.js.map" />
+    <Content Include="code\js\modules\xrange.js.map" />
+    <Content Include="code\js\themes\avocado.js.map" />
+    <Content Include="code\js\themes\dark-blue.js.map" />
+    <Content Include="code\js\themes\dark-green.js.map" />
+    <Content Include="code\js\themes\dark-unica.js.map" />
+    <Content Include="code\js\themes\gray.js.map" />
+    <Content Include="code\js\themes\grid-light.js.map" />
+    <Content Include="code\js\themes\grid.js.map" />
+    <Content Include="code\js\themes\sand-signika.js.map" />
+    <Content Include="code\js\themes\skies.js.map" />
+    <Content Include="code\js\themes\sunset.js.map" />
+    <Content Include="code\modules\accessibility.js.map" />
+    <Content Include="code\modules\annotations.js.map" />
+    <Content Include="code\modules\boost-canvas.js.map" />
+    <Content Include="code\modules\boost.js.map" />
+    <Content Include="code\modules\broken-axis.js.map" />
+    <Content Include="code\modules\bullet.js.map" />
+    <Content Include="code\modules\data.js.map" />
+    <Content Include="code\modules\drag-panes.js.map" />
+    <Content Include="code\modules\drilldown.js.map" />
+    <Content Include="code\modules\export-data.js.map" />
+    <Content Include="code\modules\exporting.js.map" />
+    <Content Include="code\modules\funnel.js.map" />
+    <Content Include="code\modules\gantt.js.map" />
+    <Content Include="code\modules\grid-axis.js.map" />
+    <Content Include="code\modules\heatmap.js.map" />
+    <Content Include="code\modules\histogram-bellcurve.js.map" />
+    <Content Include="code\modules\item-series.js.map" />
+    <Content Include="code\modules\no-data-to-display.js.map" />
+    <Content Include="code\modules\offline-exporting.js.map" />
+    <Content Include="code\modules\oldie.js.map" />
+    <Content Include="code\modules\overlapping-datalabels.js.map" />
+    <Content Include="code\modules\parallel-coordinates.js.map" />
+    <Content Include="code\modules\pareto.js.map" />
+    <Content Include="code\modules\pattern-fill.js.map" />
+    <Content Include="code\modules\sankey.js.map" />
+    <Content Include="code\modules\series-label.js.map" />
+    <Content Include="code\modules\solid-gauge.js.map" />
+    <Content Include="code\modules\static-scale.js.map" />
+    <Content Include="code\modules\stock.js.map" />
+    <Content Include="code\modules\streamgraph.js.map" />
+    <Content Include="code\modules\sunburst.js.map" />
+    <Content Include="code\modules\tilemap.js.map" />
+    <Content Include="code\modules\treemap.js.map" />
+    <Content Include="code\modules\variable-pie.js.map" />
+    <Content Include="code\modules\variwide.js.map" />
+    <Content Include="code\modules\vector.js.map" />
+    <Content Include="code\modules\windbarb.js.map" />
+    <Content Include="code\modules\wordcloud.js.map" />
+    <Content Include="code\modules\xrange.js.map" />
+    <Content Include="code\themes\avocado.js.map" />
+    <Content Include="code\themes\dark-blue.js.map" />
+    <Content Include="code\themes\dark-green.js.map" />
+    <Content Include="code\themes\dark-unica.js.map" />
+    <Content Include="code\themes\gray.js.map" />
+    <Content Include="code\themes\grid-light.js.map" />
+    <Content Include="code\themes\grid.js.map" />
+    <Content Include="code\themes\sand-signika.js.map" />
+    <Content Include="code\themes\skies.js.map" />
+    <Content Include="code\themes\sunset.js.map" />
+    <None Include="Service References\golfoservicio2\ServicioSiaService.wsdl" />
+    <None Include="Service References\golfoservicio4\ServicioSiaService.wsdl" />
+    <Content Include="packages.config" />
+    <None Include="Service References\SMS_referencia\configuration91.svcinfo" />
+    <None Include="Service References\SMS_referencia\configuration.svcinfo" />
+    <None Include="Service References\SMS_referencia\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\SMS_referencia\servicio1.disco" />
+    <None Include="Service References\golfoservicio2\configuration91.svcinfo" />
+    <None Include="Service References\golfoservicio2\configuration.svcinfo" />
+    <None Include="Service References\golfoservicio2\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <None Include="Service References\golfoservicio4\configuration91.svcinfo" />
+    <None Include="Service References\golfoservicio4\configuration.svcinfo" />
+    <None Include="Service References\golfoservicio4\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.cs</LastGenOutput>
+    </None>
+    <Content Include="aspx\shell6.aspx" />
+    <Content Include="txt\db_location.txt" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="aspx\acuenta.aspx.cs">
+      <DependentUpon>acuenta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\acuenta.aspx.designer.cs">
+      <DependentUpon>acuenta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\addmodelos.aspx.cs">
+      <DependentUpon>addmodelos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\addmodelos.aspx.designer.cs">
+      <DependentUpon>addmodelos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\admin.aspx.cs">
+      <DependentUpon>admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\admin.aspx.designer.cs">
+      <DependentUpon>admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\admineventos.aspx.cs">
+      <DependentUpon>admineventos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\admineventos.aspx.designer.cs">
+      <DependentUpon>admineventos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\adminfuentes.aspx.cs">
+      <DependentUpon>adminfuentes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\adminfuentes.aspx.designer.cs">
+      <DependentUpon>adminfuentes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\adminseg.aspx.cs">
+      <DependentUpon>adminseg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\adminseg.aspx.designer.cs">
+      <DependentUpon>adminseg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\admin_alarmas.aspx.cs">
+      <DependentUpon>admin_alarmas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\admin_alarmas.aspx.designer.cs">
+      <DependentUpon>admin_alarmas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\advendedores.aspx.cs">
+      <DependentUpon>advendedores.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\advendedores.aspx.designer.cs">
+      <DependentUpon>advendedores.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\agenandroid.aspx.cs">
+      <DependentUpon>agenandroid.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\agenandroid.aspx.designer.cs">
+      <DependentUpon>agenandroid.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\agencias.aspx.cs">
+      <DependentUpon>agencias.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\agencias.aspx.designer.cs">
+      <DependentUpon>agencias.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alarmasemail.aspx.cs">
+      <DependentUpon>alarmasemail.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alarmasemail.aspx.designer.cs">
+      <DependentUpon>alarmasemail.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alerta.aspx.cs">
+      <DependentUpon>alerta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alerta.aspx.designer.cs">
+      <DependentUpon>alerta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\altalogo.aspx.cs">
+      <DependentUpon>altalogo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\altalogo.aspx.designer.cs">
+      <DependentUpon>altalogo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_catalogo.aspx.cs">
+      <DependentUpon>alta_catalogo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_catalogo.aspx.designer.cs">
+      <DependentUpon>alta_catalogo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_eventos.aspx.cs">
+      <DependentUpon>alta_eventos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_eventos.aspx.designer.cs">
+      <DependentUpon>alta_eventos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_prosp.aspx.cs">
+      <DependentUpon>alta_prosp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_prosp.aspx.designer.cs">
+      <DependentUpon>alta_prosp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_prosp2.aspx.cs">
+      <DependentUpon>alta_prosp2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_prosp2.aspx.designer.cs">
+      <DependentUpon>alta_prosp2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_prosp_golfo.aspx.cs">
+      <DependentUpon>alta_prosp_golfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_prosp_golfo.aspx.designer.cs">
+      <DependentUpon>alta_prosp_golfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_prosp_permiso.aspx.cs">
+      <DependentUpon>alta_prosp_permiso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_prosp_permiso.aspx.designer.cs">
+      <DependentUpon>alta_prosp_permiso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_redes.aspx.cs">
+      <DependentUpon>alta_redes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_redes.aspx.designer.cs">
+      <DependentUpon>alta_redes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\alta_usuarios.aspx.cs">
+      <DependentUpon>alta_usuarios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\alta_usuarios.aspx.designer.cs">
+      <DependentUpon>alta_usuarios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\arbol.aspx.cs">
+      <DependentUpon>arbol.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\arbol.aspx.designer.cs">
+      <DependentUpon>arbol.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\barras.aspx.cs">
+      <DependentUpon>barras.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\barras.aspx.designer.cs">
+      <DependentUpon>barras.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\bitacora.aspx.cs">
+      <DependentUpon>bitacora.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\bitacora.aspx.designer.cs">
+      <DependentUpon>bitacora.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\datclient.aspx.cs">
+      <DependentUpon>datclient.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\datclient.aspx.designer.cs">
+      <DependentUpon>datclient.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\depurar.aspx.cs">
+      <DependentUpon>depurar.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\depurar.aspx.designer.cs">
+      <DependentUpon>depurar.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\detalle.aspx.cs">
+      <DependentUpon>detalle.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\detalle.aspx.designer.cs">
+      <DependentUpon>detalle.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\directorio.aspx.cs">
+      <DependentUpon>directorio.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\directorio.aspx.designer.cs">
+      <DependentUpon>directorio.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\encreporte.aspx.cs">
+      <DependentUpon>encreporte.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\encreporte.aspx.designer.cs">
+      <DependentUpon>encreporte.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\encreporte2.aspx.cs">
+      <DependentUpon>encreporte2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\encreporte2.aspx.designer.cs">
+      <DependentUpon>encreporte2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\evento.aspx.cs">
+      <DependentUpon>evento.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\evento.aspx.designer.cs">
+      <DependentUpon>evento.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\eventos_report.aspx.cs">
+      <DependentUpon>eventos_report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\eventos_report.aspx.designer.cs">
+      <DependentUpon>eventos_report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\export.aspx.cs">
+      <DependentUpon>export.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\export.aspx.designer.cs">
+      <DependentUpon>export.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\fondos.aspx.cs">
+      <DependentUpon>fondos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\fondos.aspx.designer.cs">
+      <DependentUpon>fondos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\gal1.aspx.cs">
+      <DependentUpon>gal1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\gal1.aspx.designer.cs">
+      <DependentUpon>gal1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\gerentenc.aspx.cs">
+      <DependentUpon>gerentenc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\gerentenc.aspx.designer.cs">
+      <DependentUpon>gerentenc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\grafica.aspx.cs">
+      <DependentUpon>grafica.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\grafica.aspx.designer.cs">
+      <DependentUpon>grafica.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\impprosp.aspx.cs">
+      <DependentUpon>impprosp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\impprosp.aspx.designer.cs">
+      <DependentUpon>impprosp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\ios_notifications.aspx.cs">
+      <DependentUpon>ios_notifications.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\ios_notifications.aspx.designer.cs">
+      <DependentUpon>ios_notifications.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\letter_send.aspx.cs">
+      <DependentUpon>letter_send.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\letter_send.aspx.designer.cs">
+      <DependentUpon>letter_send.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\lista_alarmas.aspx.cs">
+      <DependentUpon>lista_alarmas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\lista_alarmas.aspx.designer.cs">
+      <DependentUpon>lista_alarmas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matrices.aspx.cs">
+      <DependentUpon>matrices.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matrices.aspx.designer.cs">
+      <DependentUpon>matrices.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matriz.aspx.cs">
+      <DependentUpon>matriz.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matriz.aspx.designer.cs">
+      <DependentUpon>matriz.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matriz2.aspx.cs">
+      <DependentUpon>matriz2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matriz2.aspx.designer.cs">
+      <DependentUpon>matriz2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matriz3.aspx.cs">
+      <DependentUpon>matriz3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matriz3.aspx.designer.cs">
+      <DependentUpon>matriz3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matriz4.aspx.cs">
+      <DependentUpon>matriz4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matriz4.aspx.designer.cs">
+      <DependentUpon>matriz4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matriz5.aspx.cs">
+      <DependentUpon>matriz5.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matriz5.aspx.designer.cs">
+      <DependentUpon>matriz5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\matriz6.aspx.cs">
+      <DependentUpon>matriz6.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\matriz6.aspx.designer.cs">
+      <DependentUpon>matriz6.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\merca.aspx.cs">
+      <DependentUpon>merca.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\merca.aspx.designer.cs">
+      <DependentUpon>merca.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\modal.aspx.cs">
+      <DependentUpon>modal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\modal.aspx.designer.cs">
+      <DependentUpon>modal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\modelos.aspx.cs">
+      <DependentUpon>modelos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\modelos.aspx.designer.cs">
+      <DependentUpon>modelos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\modelos2.aspx.cs">
+      <DependentUpon>modelos2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\modelos2.aspx.designer.cs">
+      <DependentUpon>modelos2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\pedidoglobal.aspx.cs">
+      <DependentUpon>pedidoglobal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\pedidoglobal.aspx.designer.cs">
+      <DependentUpon>pedidoglobal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\pie.aspx.cs">
+      <DependentUpon>pie.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\pie.aspx.designer.cs">
+      <DependentUpon>pie.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\pie3d.aspx.cs">
+      <DependentUpon>pie3d.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\pie3d.aspx.designer.cs">
+      <DependentUpon>pie3d.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\plantillacarta.aspx.cs">
+      <DependentUpon>plantillacarta.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\plantillacarta.aspx.designer.cs">
+      <DependentUpon>plantillacarta.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\preguntas.aspx.cs">
+      <DependentUpon>preguntas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\preguntas.aspx.designer.cs">
+      <DependentUpon>preguntas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\preguntas2.aspx.cs">
+      <DependentUpon>preguntas2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\preguntas2.aspx.designer.cs">
+      <DependentUpon>preguntas2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\promocionmes.aspx.cs">
+      <DependentUpon>promocionmes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\promocionmes.aspx.designer.cs">
+      <DependentUpon>promocionmes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\prospectos.aspx.cs">
+      <DependentUpon>prospectos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\prospectos.aspx.designer.cs">
+      <DependentUpon>prospectos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\prospectosgolfo.aspx.cs">
+      <DependentUpon>prospectosgolfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\prospectosgolfo.aspx.designer.cs">
+      <DependentUpon>prospectosgolfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\prospectospermiso.aspx.cs">
+      <DependentUpon>prospectospermiso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\prospectospermiso.aspx.designer.cs">
+      <DependentUpon>prospectospermiso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\prospectos_semi.aspx.cs">
+      <DependentUpon>prospectos_semi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\prospectos_semi.aspx.designer.cs">
+      <DependentUpon>prospectos_semi.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\quest2admin.aspx.cs">
+      <DependentUpon>quest2admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\quest2admin.aspx.designer.cs">
+      <DependentUpon>quest2admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\razon.aspx.cs">
+      <DependentUpon>razon.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\razon.aspx.designer.cs">
+      <DependentUpon>razon.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\report.aspx.cs">
+      <DependentUpon>report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\report.aspx.designer.cs">
+      <DependentUpon>report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reporte.aspx.cs">
+      <DependentUpon>reporte.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reporte.aspx.designer.cs">
+      <DependentUpon>reporte.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reporte2.aspx.cs">
+      <DependentUpon>reporte2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reporte2.aspx.designer.cs">
+      <DependentUpon>reporte2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reporte3.aspx.cs">
+      <DependentUpon>reporte3.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reporte3.aspx.designer.cs">
+      <DependentUpon>reporte3.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reporte4.aspx.cs">
+      <DependentUpon>reporte4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reporte4.aspx.designer.cs">
+      <DependentUpon>reporte4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reporte5.aspx.cs">
+      <DependentUpon>reporte5.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reporte5.aspx.designer.cs">
+      <DependentUpon>reporte5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reporte6.aspx.cs">
+      <DependentUpon>reporte6.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reporte6.aspx.designer.cs">
+      <DependentUpon>reporte6.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reportegolfo.aspx.cs">
+      <DependentUpon>reportegolfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reportegolfo.aspx.designer.cs">
+      <DependentUpon>reportegolfo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reportehyp.aspx.cs">
+      <DependentUpon>reportehyp.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reportehyp.aspx.designer.cs">
+      <DependentUpon>reportehyp.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\reportes.aspx.cs">
+      <DependentUpon>reportes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\reportes.aspx.designer.cs">
+      <DependentUpon>reportes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\respuestas.aspx.cs">
+      <DependentUpon>respuestas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\respuestas.aspx.designer.cs">
+      <DependentUpon>respuestas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\respuestas2.aspx.cs">
+      <DependentUpon>respuestas2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\respuestas2.aspx.designer.cs">
+      <DependentUpon>respuestas2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\resumen.aspx.cs">
+      <DependentUpon>resumen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\resumen.aspx.designer.cs">
+      <DependentUpon>resumen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\rsalert_users.aspx.cs">
+      <DependentUpon>rsalert_users.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\rsalert_users.aspx.designer.cs">
+      <DependentUpon>rsalert_users.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\sender.aspx.cs">
+      <DependentUpon>sender.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\sender.aspx.designer.cs">
+      <DependentUpon>sender.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\send_sms.aspx.cs">
+      <DependentUpon>send_sms.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\send_sms.aspx.designer.cs">
+      <DependentUpon>send_sms.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\shell4.aspx.cs">
+      <DependentUpon>shell4.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\shell4.aspx.designer.cs">
+      <DependentUpon>shell4.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\shell5.aspx.cs">
+      <DependentUpon>shell5.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\shell5.aspx.designer.cs">
+      <DependentUpon>shell5.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\sistemas.aspx.cs">
+      <DependentUpon>sistemas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\sistemas.aspx.designer.cs">
+      <DependentUpon>sistemas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\stat.aspx.cs">
+      <DependentUpon>stat.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\stat.aspx.designer.cs">
+      <DependentUpon>stat.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\tabla1.aspx.cs">
+      <DependentUpon>tabla1.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\tabla1.aspx.designer.cs">
+      <DependentUpon>tabla1.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\tablas.aspx.cs">
+      <DependentUpon>tablas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\tablas.aspx.designer.cs">
+      <DependentUpon>tablas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\tabla_updates.aspx.cs">
+      <DependentUpon>tabla_updates.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\tabla_updates.aspx.designer.cs">
+      <DependentUpon>tabla_updates.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\testconnections.aspx.cs">
+      <DependentUpon>testconnections.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\testconnections.aspx.designer.cs">
+      <DependentUpon>testconnections.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\tomadeautos_users.aspx.cs">
+      <DependentUpon>tomadeautos_users.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\tomadeautos_users.aspx.designer.cs">
+      <DependentUpon>tomadeautos_users.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\total.aspx.cs">
+      <DependentUpon>total.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\total.aspx.designer.cs">
+      <DependentUpon>total.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\usersquesttablets.aspx.cs">
+      <DependentUpon>usersquesttablets.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\usersquesttablets.aspx.designer.cs">
+      <DependentUpon>usersquesttablets.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\usuariostablets.aspx.cs">
+      <DependentUpon>usuariostablets.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\usuariostablets.aspx.designer.cs">
+      <DependentUpon>usuariostablets.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\vendedores.aspx.cs">
+      <DependentUpon>vendedores.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\vendedores.aspx.designer.cs">
+      <DependentUpon>vendedores.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\vendedores2.aspx.cs">
+      <DependentUpon>vendedores2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\vendedores2.aspx.designer.cs">
+      <DependentUpon>vendedores2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\vend_mercedes.aspx.cs">
+      <DependentUpon>vend_mercedes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\vend_mercedes.aspx.designer.cs">
+      <DependentUpon>vend_mercedes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\ventana.aspx.cs">
+      <DependentUpon>ventana.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\ventana.aspx.designer.cs">
+      <DependentUpon>ventana.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\ventana2.aspx.cs">
+      <DependentUpon>ventana2.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\ventana2.aspx.designer.cs">
+      <DependentUpon>ventana2.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="index.aspx.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="index.aspx.designer.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Service References\golfoservicio2\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\golfoservicio4\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="Service References\SMS_referencia\Reference.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="aspx\shell6.aspx.cs">
+      <DependentUpon>shell6.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="aspx\shell6.aspx.designer.cs">
+      <DependentUpon>shell6.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="css\fonts\fontello.eot" />
+    <Content Include="css\fonts\fontello.svg" />
+    <Content Include="css\fonts\fontello.ttf" />
+    <Content Include="css\fonts\fontello.woff" />
+    <None Include="Properties\PublishProfiles\quest2.pubxml" />
+    <None Include="Service References\SMS_referencia\servicio1.wsdl" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="eventosfiles\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Service References\golfoservicio2\" />
+    <WCFMetadataStorage Include="Service References\golfoservicio4\" />
+    <WCFMetadataStorage Include="Service References\SMS_referencia\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>1089</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:3750/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
